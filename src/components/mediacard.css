@@ -1,0 +1,63 @@
+
+
+
+.mediacard{
+    position: relative;
+    width: 241px;
+    height: 400px;
+    background-color: rgb(30, 2, 41);
+    margin-left: 20px;
+    border-radius: 12px;
+     transition: all 0.3s ease;
+}
+.mediacard:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+.mediacardimage {
+  overflow: hidden;
+}
+
+/* 🔥 IMAGE HOVER (zoom effect) */
+.mediacardimage img {
+  transition: transform 0.4s ease;
+}
+
+.mediacard:hover .mediacardimage img {
+  transform: scale(1.1);
+}.mediacard:hover .mediacard_title {
+  color: #60a5fa;
+}
+.mediacardimage{
+    position: relative;
+    left: 4px;
+    top: 5px;
+    
+}
+.mediacardinfo{
+position: relative;
+background-color: rgb(62, 20, 63);
+top: -20px;
+height: 70px;
+border-radius: 12px;
+border-color: rgb(161, 149, 149);
+}
+.mediacard_title{
+position: relative;
+top: -7px;
+left: 30px;
+color: rgb(255, 240, 240);
+}
+.mediacard_rating{
+position: relative;
+top: -30px;
+font: bold;
+color: aliceblue;
+left: 40px;
+}
+.type{
+position: relative;
+top: -47px;
+color: aliceblue;
+left: 30px;
+}

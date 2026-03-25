@@ -1,0 +1,32 @@
+
+
+
+
+.Media-title {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+
+.Media-items {
+  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 34fr));
+  /* flex-direction: column; */
+  position: relative;
+  top: 600px;
+  gap: 90px;
+  padding: 167px;
+  
+  align-items: center; 
+}
+
+
+.Media-items > * {
+  transition: 0.3s ease;
+}
+
+.Media-items > *:hover {
+  transform: scale(1.03);
+}

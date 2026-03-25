@@ -1,0 +1,36 @@
+ul {
+  position: relative;
+  background-color: black;
+  list-style-type: none;
+  display: flex;
+  gap: 30px;
+  
+   
+    margin-right: 20px;
+    gap: 20px;
+    width: 1311px;
+    height: 125px;
+    top: -30px;
+    font-size: 26px;
+    }
+
+ul li{
+    position: relative;
+    top: 30px;
+    color: white;
+    text-decoration: none;
+    left: 700px;
+    
+}
+
+ul li :Link{
+    top: 30px;
+    color: white;
+    text-decoration: none;
+    text-decoration-color: black;
+}
+.logo{
+  position: relative;
+  color: white;
+  top: 1px;
+}

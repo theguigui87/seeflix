@@ -1,0 +1,14 @@
+.media{
+    position: relative;
+    left: 550px;
+    font-size: 70px;
+    color: white;
+    animation: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition: transform 0.4s ease;
+    width: 200px;
+}
+.media:hover{
+     transform: scale(1.05);
+    color: #60a5fa;
+
+}

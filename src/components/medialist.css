@@ -1,0 +1,19 @@
+.media_list{
+    position: relative;
+    top: -200px;
+    
+}
+.media-items{
+    position: relative;
+    display :flex;
+    position: relative;
+    top: 950px;
+    /* flex-direction: column; */
+    padding: 40px;
+    
+}
+.media_title{
+    position: relative;
+    top: 980px;
+    color: white;
+}
